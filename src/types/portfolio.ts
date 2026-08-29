@@ -1,16 +1,9 @@
 export type Locale = "en" | "pt" | "es";
 
-export type ExperienceId = "fourFight" | "norad" | "upGames" | "mentoring";
 
-export interface Experience {
-  id: ExperienceId;
-  company: string;
-  priority: "primary" | "supporting";
-  current?: boolean;
-  technologies?: readonly string[];
-}
 
-export type EducationItemId = "programming" | "highSchool" | "university";
+
+export type EducationItemId = "programming" | "university";
 export type EducationIconId = "code" | "school" | "university";
 
 export interface EducationItem {
@@ -22,7 +15,7 @@ export interface EducationItem {
 }
 
 export interface NavigationLink {
-  id: "home" | "projects" | "experience" | "community" | "about" | "skills" | "education" | "contact";
+  id: "home" | "projects" | "community" | "about" | "skills" | "education" | "contact";
   href: `#${string}`;
 }
 
@@ -119,10 +112,6 @@ export interface Project {
   imageHeight: number;
 }
 
-export interface PersonalProject {
-  id: "localAiAssistant";
-  technologies: readonly string[];
-}
 
 export interface SocialLink {
   id: "github" | "linkedin" | "email";

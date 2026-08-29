@@ -8,7 +8,7 @@ import { SiGithub, SiGmail, SiWhatsapp } from "react-icons/si";
 import { LanguageSelector } from "@/components/LanguageSelector";
 import { CommunitySection } from "@/components/CommunitySection";
 import { EducationSection } from "@/components/EducationSection";
-import { ExperienceSection } from "@/components/ExperienceSection";
+
 import { HeroSection } from "@/components/HeroSection";
 import { ProjectsSection } from "@/components/ProjectsSection";
 import { SkillGlyph } from "@/components/SkillGlyph";
@@ -261,7 +261,6 @@ export function PortfolioApp() {
       <main id="main-content" tabIndex={-1}>
         <HeroSection text={text} />
         <ProjectsSection text={text} />
-        <ExperienceSection text={text} />
         <CommunitySection text={text} />
         <section id="about" className="content-section page-container" aria-labelledby="about-title">
           <div className="about-layout">

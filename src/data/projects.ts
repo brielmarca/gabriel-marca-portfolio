@@ -1,4 +1,4 @@
-import type { PersonalProject, Project } from "@/types/portfolio";
+import type { Project } from "@/types/portfolio";
 
 export const projects: readonly Project[] = [
   {
@@ -23,9 +23,3 @@ export const projects: readonly Project[] = [
   },
 ];
 
-export const personalProjects: readonly PersonalProject[] = [
-  {
-    id: "localAiAssistant",
-    technologies: ["Python", "Ollama", "Tool Routing", "Automation", "Linux", "Monitoring"],
-  },
-];

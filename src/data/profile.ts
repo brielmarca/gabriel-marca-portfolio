@@ -17,8 +17,4 @@ export const educationItems: readonly EducationItem[] = [
     institution: "Escola Padre Alberto Neto",
     location: "Queluz, Portugal",
   },
-  {
-    id: "highSchool",
-    icon: "school",
-  },
 ] as const;
