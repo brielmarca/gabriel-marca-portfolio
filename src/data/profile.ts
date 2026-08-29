@@ -1,11 +1,16 @@
 import type { EducationItem } from "@/types/portfolio";
 
 export const profile = {
-  age: 18,
   country: "brazil",
 } as const;
 
 export const educationItems: readonly EducationItem[] = [
+  {
+    id: "university",
+    icon: "university",
+    institution: "University of the People",
+    status: "current",
+  },
   {
     id: "programming",
     icon: "code",
@@ -15,12 +20,5 @@ export const educationItems: readonly EducationItem[] = [
   {
     id: "highSchool",
     icon: "school",
-  },
-  {
-    id: "universityGoal",
-    icon: "university",
-    institution: "Universidade Aberta",
-    location: "Portugal",
-    status: "planned",
   },
 ] as const;

@@ -7,9 +7,14 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "sw
 const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", display: "swap" });
 const jetBrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
+const siteUrl = "https://brielmarca-portfolio.pages.dev";
+
 export const metadata: Metadata = {
   title: "Gabriel Marca | Full-Stack Developer",
   description: "Gabriel Marca builds secure, production-ready web systems for businesses.",
+  metadataBase: new URL(siteUrl),
+  authors: [{ name: "Gabriel Marca", url: siteUrl }],
+  creator: "Gabriel Marca",
 };
 
 const themeInitializationScript = `(()=>{let saved=null;try{saved=localStorage.getItem("portfolio-theme")}catch{}let theme=saved==="dark"||saved==="light"?saved:"dark";if(saved!=="dark"&&saved!=="light")try{theme=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}catch{}document.documentElement.dataset.theme=theme})();`;

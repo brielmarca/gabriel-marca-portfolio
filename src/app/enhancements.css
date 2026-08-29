@@ -196,47 +196,13 @@
     grid-column: span 3;
   }
 
-  .enhanced-skills-grid .enhanced-skill-card:nth-child(n + 5) {
+  .enhanced-skills-grid .enhanced-skill-card:nth-child(-n + 3) {
     grid-column: span 4;
   }
 
-  .enhanced-skills-grid .enhanced-skill-card:is([data-category="databases"], [data-category="infrastructure"], [data-category="security"]) ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .enhanced-skills-grid .enhanced-skill-card:nth-child(n + 4) {
+    grid-column: span 6;
   }
-
-}
-
-/* Detailed project explanation */
-.project-introduction {
-  margin-bottom: 14px;
-}
-
-.project-highlights {
-  display: grid;
-  gap: 9px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.project-highlights li {
-  position: relative;
-  padding-left: 18px;
-  color: var(--body-copy);
-  font-size: 15px;
-  line-height: 1.58;
-}
-
-.project-highlights li::before {
-  content: "";
-  position: absolute;
-  top: 0.7em;
-  left: 1px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--secondary);
-  box-shadow: 0 0 9px rgba(116, 199, 248, 0.45);
 }
 
 /* Real contact platform icons */
@@ -266,6 +232,10 @@ body,
 .skill-card,
 .project-card,
 .project-content,
+.personal-project,
+.experience-entry,
+.community-panel,
+.community-introduction,
 .contact-panel,
 .site-footer,
 .interface-card,
@@ -313,7 +283,7 @@ html[data-theme="light"] .contact-action-icon[data-platform="github"] {
 
 }
 
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1199px) {
   .enhanced-header-inner {
     display: flex;
     justify-content: space-between;
@@ -331,9 +301,5 @@ html[data-theme="light"] .contact-action-icon[data-platform="github"] {
 @media (max-width: 520px) {
   .brand {
     font-size: 21px;
-  }
-
-  .project-highlights li {
-    font-size: 14px;
   }
 }

@@ -61,7 +61,13 @@ export function LanguageSelector({ text }: Readonly<{ text: Messages["language"]
   };
 
   return (
-    <div className="language-selector" ref={rootRef}>
+    <div
+      className="language-selector"
+      ref={rootRef}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setIsOpen(false);
+      }}
+    >
       <button
         ref={buttonRef}
         type="button"
@@ -83,7 +89,13 @@ export function LanguageSelector({ text }: Readonly<{ text: Messages["language"]
         <span aria-hidden="true">{locale.toUpperCase()}</span>
       </button>
       {isOpen && (
-        <div id="language-menu" className="language-menu" role="menu" aria-label={text.menu} onKeyDown={handleMenuKeyDown}>
+        <div
+          id="language-menu"
+          className="language-menu"
+          role="menu"
+          aria-label={text.menu}
+          onKeyDown={handleMenuKeyDown}
+        >
           {locales.map((optionLocale, index) => (
             <button
               key={optionLocale}
