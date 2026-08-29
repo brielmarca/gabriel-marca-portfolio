@@ -1,4 +1,4 @@
-import type { Project } from "@/types/portfolio";
+import type { PersonalProject, Project } from "@/types/portfolio";
 
 export const projects: readonly Project[] = [
   {
@@ -20,5 +20,12 @@ export const projects: readonly Project[] = [
     image: "/images/projects/norad-capital/hero.webp",
     imageWidth: 1859,
     imageHeight: 971,
+  },
+];
+
+export const personalProjects: readonly PersonalProject[] = [
+  {
+    id: "localAiAssistant",
+    technologies: ["Python", "Ollama", "Tool Routing", "Automation", "Linux", "Monitoring"],
   },
 ];

@@ -6,7 +6,7 @@
   <a href="https://github.com/brielmarca"><img src="https://img.shields.io/badge/Developer-Gabriel%20Marca-181717?style=for-the-badge&logo=github&logoColor=white" alt="Gabriel Marca on GitHub" /></a>
 </p>
 
-> A multilingual portfolio presenting production-ready full-stack projects, technical skills, professional experience and contact information.
+> A multilingual portfolio presenting full-stack client projects, core engineering skills, education and contact information.
 
 ---
 
@@ -19,7 +19,7 @@ This portfolio was designed to present my work as a full-stack developer with a 
 - [x] English, Portuguese and Spanish content
 - [x] Responsive layout for mobile, tablet and desktop
 - [x] Dark and light themes
-- [x] Project case studies with live links
+- [x] Recruiter-friendly project summaries with live links
 - [x] Accessible navigation and semantic page structure
 - [x] Static deployment through Cloudflare Pages
 
@@ -40,16 +40,18 @@ This portfolio was designed to present my work as a full-stack developer with a 
   <img src="https://img.shields.io/badge/Cloudflare%20Pages-Deployment-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
   <img src="https://img.shields.io/badge/Responsive-Design-0A66C2?style=for-the-badge" alt="Responsive design" />
   <img src="https://img.shields.io/badge/Accessibility-Considered-4A154B?style=for-the-badge" alt="Accessibility" />
-  <img src="https://img.shields.io/badge/SEO-Structured-47A248?style=for-the-badge&logo=google&logoColor=white" alt="SEO" />
+  <img src="https://img.shields.io/badge/SEO-Metadata%20%26%20Structured%20Data-47A248?style=for-the-badge&logo=google&logoColor=white" alt="SEO metadata and structured data" />
 </p>
 
 ## Project Structure
 
 ```text
-app/          routes, layouts and localized pages
-components/   reusable interface components
-public/       static assets
-styles/       global styling and theme foundations
+src/app/          route, layout, metadata and global styles
+src/components/   reusable sections and interactive controls
+src/data/         profile, project, skill, navigation and contact data
+src/i18n/         English, Portuguese and Spanish client-side localization
+src/types/        shared TypeScript models
+public/           static image assets
 ```
 
 ## How to Run the Project
@@ -79,10 +81,6 @@ npm run build
 ## Project Status
 
 Active portfolio under continuous improvement.
-
-## License
-
-This project is under the MIT License. See the `LICENSE` file for more details.
 
 ## Contact
 

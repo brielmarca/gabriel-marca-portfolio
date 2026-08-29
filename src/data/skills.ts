@@ -105,3 +105,48 @@ export const skillCategories: readonly SkillCategory[] = [
     ],
   },
 ];
+
+export const coreSkillCategories: readonly SkillCategory[] = [
+  {
+    code: "01",
+    icon: "backend",
+    items: [
+      { icon: "java", color: "#E76F00" },
+      { icon: "springBoot", color: "#6DB33F" },
+      { icon: "restApi", color: "#74C7F8" },
+    ],
+  },
+  {
+    code: "02",
+    icon: "frontend",
+    items: [
+      { icon: "react", color: "#61DAFB" },
+      { icon: "typescript", color: "#3178C6" },
+    ],
+  },
+  {
+    code: "03",
+    icon: "databases",
+    items: [
+      { icon: "postgresql", color: "#4169E1" },
+    ],
+  },
+  {
+    code: "04",
+    icon: "infrastructure",
+    items: [
+      { icon: "docker", color: "#2496ED" },
+      { icon: "linux", color: "#F4C430" },
+      { icon: "git", color: "#F05032" },
+    ],
+  },
+  {
+    code: "05",
+    icon: "security",
+    items: [
+      { icon: "authenticationAuthorization", color: "#BB86FC" },
+      { icon: "springSecurity", color: "#6DB33F" },
+      { icon: "https", color: "#22C55E" },
+    ],
+  },
+];

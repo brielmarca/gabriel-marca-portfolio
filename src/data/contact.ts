@@ -16,7 +16,7 @@ export function validateWhatsAppUrl(value: string | undefined): string | undefin
 export const whatsappUrl = validateWhatsAppUrl(process.env.NEXT_PUBLIC_WHATSAPP_URL);
 
 export const socialLinks = [
-  { label: "GitHub", href: "https://github.com/brielmarca" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/gabrielmarca" },
-  { label: "Email", href: `mailto:${emailAddress}` },
+  { id: "github", label: "GitHub", href: "https://github.com/brielmarca" },
+  { id: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/gabrielmarca" },
+  { id: "email", label: "Email", href: `mailto:${emailAddress}` },
 ] as const satisfies readonly SocialLink[];

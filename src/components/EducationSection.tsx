@@ -10,10 +10,6 @@ const educationIcons: Record<EducationIconId, IconType> = {
   university: FaGraduationCap,
 };
 
-function formatAge(template: string) {
-  return template.replace("{age}", String(profile.age));
-}
-
 export function EducationSection({ text }: Readonly<{ text: Messages }>) {
   return (
     <section id="education" className="content-section page-container education-section" aria-labelledby="education-title">
@@ -23,7 +19,7 @@ export function EducationSection({ text }: Readonly<{ text: Messages }>) {
         <span className="heading-rule" aria-hidden="true" />
         <p className="education-meta">
           <FaLocationDot aria-hidden="true" focusable="false" />
-          {formatAge(text.education.ageLocation).replace("{country}", text.education.countries[profile.country])}
+          {text.education.location.replace("{country}", text.education.countries[profile.country])}
         </p>
       </div>
       <div className="education-grid">

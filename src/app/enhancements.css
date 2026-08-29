@@ -196,47 +196,13 @@
     grid-column: span 3;
   }
 
-  .enhanced-skills-grid .enhanced-skill-card:nth-child(n + 5) {
+  .enhanced-skills-grid .enhanced-skill-card:nth-child(-n + 3) {
     grid-column: span 4;
   }
 
-  .enhanced-skills-grid .enhanced-skill-card:is([data-category="databases"], [data-category="infrastructure"], [data-category="security"]) ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .enhanced-skills-grid .enhanced-skill-card:nth-child(n + 4) {
+    grid-column: span 6;
   }
-
-}
-
-/* Detailed project explanation */
-.project-introduction {
-  margin-bottom: 14px;
-}
-
-.project-highlights {
-  display: grid;
-  gap: 9px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.project-highlights li {
-  position: relative;
-  padding-left: 18px;
-  color: var(--body-copy);
-  font-size: 15px;
-  line-height: 1.58;
-}
-
-.project-highlights li::before {
-  content: "";
-  position: absolute;
-  top: 0.7em;
-  left: 1px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--secondary);
-  box-shadow: 0 0 9px rgba(116, 199, 248, 0.45);
 }
 
 /* Real contact platform icons */
@@ -266,6 +232,10 @@ body,
 .skill-card,
 .project-card,
 .project-content,
+.personal-project,
+.experience-entry,
+.community-panel,
+.community-introduction,
 .contact-panel,
 .site-footer,
 .interface-card,
@@ -313,7 +283,7 @@ html[data-theme="light"] .contact-action-icon[data-platform="github"] {
 
 }
 
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1199px) {
   .enhanced-header-inner {
     display: flex;
     justify-content: space-between;
@@ -332,8 +302,68 @@ html[data-theme="light"] .contact-action-icon[data-platform="github"] {
   .brand {
     font-size: 21px;
   }
+}
 
-  .project-highlights li {
-    font-size: 14px;
+/* Additional Technologies section - complete verified technical inventory */
+.additional-skills-section {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--section-border);
+}
+
+.additional-skills-section .section-heading.is-centered {
+  margin-bottom: 24px;
+}
+
+.additional-skill-category {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--section-border);
+}
+
+.additional-skill-category:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.additional-skill-category-label {
+  margin: 0 0 16px;
+  color: var(--text-subtle);
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.additional-skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.additional-skill-item {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 0;
+  overflow-wrap: break-word;
+  color: var(--text-subtle);
+  font-size: 12px;
+}
+
+.additional-skill-item .skill-item-icon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 767px) {
+  .additional-skill-list {
+    grid-template-columns: 1fr;
   }
 }

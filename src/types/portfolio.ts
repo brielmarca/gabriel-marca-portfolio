@@ -1,6 +1,16 @@
 export type Locale = "en" | "pt" | "es";
 
-export type EducationItemId = "programming" | "highSchool" | "universityGoal";
+export type ExperienceId = "fourFight" | "norad" | "upGames" | "mentoring";
+
+export interface Experience {
+  id: ExperienceId;
+  company: string;
+  priority: "primary" | "supporting";
+  current?: boolean;
+  technologies?: readonly string[];
+}
+
+export type EducationItemId = "programming" | "highSchool" | "university";
 export type EducationIconId = "code" | "school" | "university";
 
 export interface EducationItem {
@@ -8,11 +18,11 @@ export interface EducationItem {
   icon: EducationIconId;
   institution?: string;
   location?: string;
-  status?: "planned";
+  status?: "current";
 }
 
 export interface NavigationLink {
-  id: "home" | "about" | "skills" | "projects" | "contact";
+  id: "home" | "projects" | "experience" | "community" | "about" | "skills" | "education" | "contact";
   href: `#${string}`;
 }
 
@@ -107,20 +117,15 @@ export interface Project {
   image: string;
   imageWidth: number;
   imageHeight: number;
-  testimonial?: Readonly<Partial<Record<Locale, ProjectTestimonial>>>;
 }
 
-export interface ProjectTestimonial {
-  quote: string;
-  author: string;
-  role: string;
-  avatar?: {
-    src: string;
-    alt: string;
-  };
+export interface PersonalProject {
+  id: "localAiAssistant";
+  technologies: readonly string[];
 }
 
 export interface SocialLink {
+  id: "github" | "linkedin" | "email";
   label: string;
   href: string;
 }
