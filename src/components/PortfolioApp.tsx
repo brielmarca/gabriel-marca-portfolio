@@ -14,12 +14,27 @@ import { ProjectsSection } from "@/components/ProjectsSection";
 import { SkillGlyph } from "@/components/SkillGlyph";
 import { emailAddress, socialLinks, whatsappUrl } from "@/data/contact";
 import { navigationLinks } from "@/data/navigation";
-import { coreSkillCategories } from "@/data/skills";
+import { coreSkillCategories, skillCategories } from "@/data/skills";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { messages } from "@/i18n/messages";
 
 const themeStorageKey = "portfolio-theme";
 type Theme = "dark" | "light";
+
+const coreItemIcons = new Set([
+  "java",
+  "springBoot",
+  "restApi",
+  "react",
+  "typescript",
+  "postgresql",
+  "docker",
+  "linux",
+  "git",
+  "authenticationAuthorization",
+  "springSecurity",
+  "https",
+]);
 
 function subscribeToTheme(onThemeChange: () => void) {
   const observer = new MutationObserver(onThemeChange);
@@ -265,6 +280,8 @@ export function PortfolioApp() {
             <span className="heading-rule" aria-hidden="true" />
             <p className="section-description">{text.skillsSection.description}</p>
           </div>
+
+          {/* Core Stack - primary engineering profile */}
           <div className="skills-grid enhanced-skills-grid">
             {coreSkillCategories.map((category) => (
               <article className="skill-card enhanced-skill-card" data-category={category.icon} key={category.code}>
@@ -288,6 +305,30 @@ export function PortfolioApp() {
               </article>
             ))}
           </div>
+
+          {/* Additional Technologies - complete verified technical inventory */}
+          {skillCategories.length > 0 && (
+            <div className="additional-skills-section">
+              {skillCategories.map((category) => {
+                const nonCoreItems = category.items.filter((item) => !coreItemIcons.has(item.icon));
+                if (nonCoreItems.length === 0) return null;
+
+                return (
+                  <div key={category.code} className="additional-skill-category">
+                    <h4 className="additional-skill-category-label">{text.skillLabels[category.icon]}</h4>
+                    <ul className="additional-skill-list">
+                      {nonCoreItems.map((item) => (
+                        <li key={item.icon} className="additional-skill-item">
+                          <span className="skill-item-icon" data-icon={item.icon} aria-hidden="true" style={{ color: item.color }}><SkillGlyph icon={item.icon} /></span>
+                          <span>{text.skillLabels[item.icon]}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
+          )}
         </section>
         <EducationSection text={text} />
         <section id="contact" className="contact-section page-container" aria-labelledby="contact-title">

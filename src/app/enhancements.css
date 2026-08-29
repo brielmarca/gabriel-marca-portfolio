@@ -303,3 +303,67 @@ html[data-theme="light"] .contact-action-icon[data-platform="github"] {
     font-size: 21px;
   }
 }
+
+/* Additional Technologies section - complete verified technical inventory */
+.additional-skills-section {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--section-border);
+}
+
+.additional-skills-section .section-heading.is-centered {
+  margin-bottom: 24px;
+}
+
+.additional-skill-category {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--section-border);
+}
+
+.additional-skill-category:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.additional-skill-category-label {
+  margin: 0 0 16px;
+  color: var(--text-subtle);
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.additional-skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.additional-skill-item {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 0;
+  overflow-wrap: break-word;
+  color: var(--text-subtle);
+  font-size: 12px;
+}
+
+.additional-skill-item .skill-item-icon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 767px) {
+  .additional-skill-list {
+    grid-template-columns: 1fr;
+  }
+}
