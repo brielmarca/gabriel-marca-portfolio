@@ -29,7 +29,15 @@ export function HeroSection({ text }: Readonly<{ text: Messages }>) {
       <div className="hero-visual">
         <div className="portrait-frame">
           <div className="portrait-glow" aria-hidden="true" />
-          <Image src="/images/gabriel/portrait-professional.webp" alt={text.accessibility.portraitAlt} width={1122} height={1402} priority sizes="(max-width: 767px) 70vw, (max-width: 1023px) 40vw, 34vw" className="portrait-image" />
+          <Image
+            src="/images/gabriel/portrait-professional.webp"
+            alt={text.accessibility.portraitAlt}
+            width={1122}
+            height={1402}
+            priority
+            sizes="(max-width: 767px) 70vw, (max-width: 1023px) 40vw, 34vw"
+            className="portrait-image"
+          />
           <div className="interface-card deploy-card" aria-hidden="true"><span>PRODUCTION_STATUS</span><br />client system <b>[LIVE]</b></div>
         </div>
       </div>
