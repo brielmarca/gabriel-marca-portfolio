@@ -102,11 +102,11 @@ export interface SkillCategory {
 }
 
 export interface Project {
-  id: "fourFight" | "norad";
+  id: "techniks" | "fourFight" | "norad";
   name: string;
-  url: string;
+  url?: string;
   technologies: readonly string[];
-  statuses: readonly ("live" | "production" | "paid" | "development" | "preview")[];
+  statuses: readonly ("live" | "production" | "paid" | "development" | "preview" | "internal")[];
   image: string;
   imageWidth: number;
   imageHeight: number;
@@ -118,3 +118,4 @@ export interface SocialLink {
   label: string;
   href: string;
 }
+

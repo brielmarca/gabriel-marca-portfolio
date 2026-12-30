@@ -2,6 +2,15 @@ import type { Project } from "@/types/portfolio";
 
 export const projects: readonly Project[] = [
   {
+    id: "techniks",
+    name: "Techniks ERP",
+    technologies: ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "Docker", "REST APIs", "Flyway"],
+    statuses: ["production", "internal"],
+    image: "/images/projects/techniks-erp/dashboard.webp",
+    imageWidth: 1440,
+    imageHeight: 900,
+  },
+  {
     id: "fourFight",
     name: "4Four Fight Academy",
     url: "https://4fourfight.com/",
@@ -22,4 +31,5 @@ export const projects: readonly Project[] = [
     imageHeight: 971,
   },
 ];
+
 

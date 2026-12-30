@@ -112,6 +112,7 @@ export function PortfolioApp() {
   const text = messages[locale];
   const theme = useSyncExternalStore<Theme>(subscribeToTheme, getThemeSnapshot, () => "dark");
   const [isOpen, setIsOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const menuPanelRef = useRef<HTMLElement>(null);
   const menuWrapperRef = useRef<HTMLDivElement>(null);
@@ -129,6 +130,31 @@ export function PortfolioApp() {
 
     mediaQuery.addEventListener("change", followSystemTheme);
     return () => mediaQuery.removeEventListener("change", followSystemTheme);
+  }, []);
+
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const headerHeight = document.querySelector("header")?.getBoundingClientRect().height ?? 72;
+      const threshold = headerHeight + Math.min(160, window.innerHeight * 0.22);
+      const sections = navigationLinks.map(({ id }) => document.getElementById(id)).filter((item): item is HTMLElement => item !== null);
+      let current = sections[0]?.id ?? "home";
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= threshold) current = section.id;
+      }
+      if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) current = "contact";
+      setActiveSection(current);
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+    };
   }, []);
 
   useEffect(() => {
@@ -217,7 +243,7 @@ export function PortfolioApp() {
             <ul className="flex items-center gap-1 lg:gap-4">
               {navigationLinks.map((link) => (
                 <li key={link.id}>
-                  <a className="nav-link" href={link.href}>{text.navigation[link.id]}</a>
+                  <a className="nav-link" href={link.href} aria-current={activeSection === link.id ? "location" : undefined}>{text.navigation[link.id]}</a>
                 </li>
               ))}
             </ul>
@@ -243,10 +269,9 @@ export function PortfolioApp() {
               {isOpen && (
                 <nav ref={menuPanelRef} id="mobile-navigation" aria-label={text.accessibility.mobileNavigation} className="mobile-nav-panel">
                   <ul>
-                    {navigationLinks.map((link, index) => (
+                    {navigationLinks.map((link) => (
                       <li key={link.id}>
-                        <a href={link.href} onClick={() => closeAndFocusSection(link.href)}>
-                          <span aria-hidden="true">0{index + 1}</span>
+                        <a href={link.href} aria-current={activeSection === link.id ? "location" : undefined} onClick={() => closeAndFocusSection(link.href)}>
                           {text.navigation[link.id]}
                         </a>
                       </li>
@@ -265,18 +290,14 @@ export function PortfolioApp() {
         <section id="about" className="content-section page-container" aria-labelledby="about-title">
           <div className="about-layout">
             <div className="section-heading">
-              <p className="technical-label">{text.annotations.about}</p>
               <h2 id="about-title" tabIndex={-1}>{text.about.title}</h2>
-              <span className="heading-rule" aria-hidden="true" />
             </div>
             <div className="about-copy">{text.about.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
           </div>
         </section>
         <section id="skills" className="content-section page-container" aria-labelledby="skills-title">
-          <div className="section-heading is-centered">
-            <p className="technical-label">{text.annotations.skills}</p>
+          <div className="section-heading">
             <h2 id="skills-title" tabIndex={-1}>{text.skillsSection.title}</h2>
-            <span className="heading-rule" aria-hidden="true" />
             <p className="section-description">{text.skillsSection.description}</p>
           </div>
 
@@ -287,8 +308,7 @@ export function PortfolioApp() {
                 <div className="skill-card-header">
                   <span className="skill-icon" aria-hidden="true"><SkillGlyph icon={category.icon} /></span>
                   <h3>{text.skillLabels[category.icon]}</h3>
-                  <span className="skill-index" aria-hidden="true">{category.code}</span>
-                </div>
+                  </div>
                 <ul>
                   {category.items.map((item, index) => {
                     const startsGroup = item.group && item.group !== category.items[index - 1]?.group;
@@ -307,14 +327,16 @@ export function PortfolioApp() {
 
           {/* Additional Technologies - complete verified technical inventory */}
           {skillCategories.length > 0 && (
-            <div className="additional-skills-section">
+            <details className="additional-skills-section">
+              <summary>{text.skillsSection.additionalTitle}<span className="details-chevron" aria-hidden="true" /></summary>
+              <div className="additional-skills-body">
               {skillCategories.map((category) => {
                 const nonCoreItems = category.items.filter((item) => !coreItemIcons.has(item.icon));
                 if (nonCoreItems.length === 0) return null;
 
                 return (
                   <div key={category.code} className="additional-skill-category">
-                    <h4 className="additional-skill-category-label">{text.skillLabels[category.icon]}</h4>
+                    <h3 className="additional-skill-category-label">{text.skillLabels[category.icon]}</h3>
                     <ul className="additional-skill-list">
                       {nonCoreItems.map((item) => (
                         <li key={item.icon} className="additional-skill-item">
@@ -326,13 +348,13 @@ export function PortfolioApp() {
                   </div>
                 );
               })}
-            </div>
+              </div>
+            </details>
           )}
         </section>
         <EducationSection text={text} />
         <section id="contact" className="contact-section page-container" aria-labelledby="contact-title">
           <div className="contact-panel">
-            <p className="technical-label">{text.annotations.contact}</p>
             <h2 id="contact-title" tabIndex={-1}>{text.contact.titleStart} <em>{text.contact.titleEmphasis}</em></h2>
             <p>{text.contact.description}</p>
             <div className="contact-links">
@@ -357,3 +379,4 @@ export function PortfolioApp() {
     </>
   );
 }
+

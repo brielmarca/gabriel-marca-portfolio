@@ -6,9 +6,7 @@ export function CommunitySection({ text }: Readonly<{ text: Messages }>) {
   return (
     <section id="community" className="content-section page-container" aria-labelledby="community-title">
       <div className="section-heading">
-        <p className="technical-label">{text.annotations.community}</p>
         <h2 id="community-title" tabIndex={-1}>{text.community.title}</h2>
-        <span className="heading-rule" aria-hidden="true" />
       </div>
       <article className="community-panel">
         <div className="community-introduction">
@@ -24,9 +22,8 @@ export function CommunitySection({ text }: Readonly<{ text: Messages }>) {
           </div>
         </div>
         <ol className="community-principles">
-          {principleKeys.map((key, index) => (
+          {principleKeys.map((key) => (
             <li key={key}>
-              <span className="community-principle-index" aria-hidden="true">0{index + 1}</span>
               <div>
                 <h3>{text.community.principles[key].title}</h3>
                 <p>{text.community.principles[key].description}</p>
@@ -38,3 +35,4 @@ export function CommunitySection({ text }: Readonly<{ text: Messages }>) {
     </section>
   );
 }
+

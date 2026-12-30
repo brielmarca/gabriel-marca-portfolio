@@ -14,9 +14,7 @@ export function EducationSection({ text }: Readonly<{ text: Messages }>) {
   return (
     <section id="education" className="content-section page-container education-section" aria-labelledby="education-title">
       <div className="section-heading education-heading">
-        <p className="technical-label">{text.annotations.education}</p>
         <h2 id="education-title" tabIndex={-1}>{text.education.title}</h2>
-        <span className="heading-rule" aria-hidden="true" />
         <p className="education-meta">
           <FaLocationDot aria-hidden="true" focusable="false" />
           {text.education.location.replace("{country}", text.education.countries[profile.country])}
@@ -48,3 +46,4 @@ export function EducationSection({ text }: Readonly<{ text: Messages }>) {
     </section>
   );
 }
+
