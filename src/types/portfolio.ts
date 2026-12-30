@@ -105,6 +105,7 @@ export interface Project {
   id: "techniks" | "fourFight" | "norad";
   name: string;
   url?: string;
+  repositoryUrl?: string;
   technologies: readonly string[];
   statuses: readonly ("live" | "production" | "paid" | "development" | "preview" | "internal")[];
   image: string;

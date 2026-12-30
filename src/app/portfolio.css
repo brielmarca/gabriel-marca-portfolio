@@ -253,3 +253,9 @@ details[open] .details-chevron { transform: rotate(225deg); margin-top: 4px; }
   .contact-links { grid-template-columns: 1fr; }
 }
 @media(prefers-reduced-motion:reduce){ html { scroll-behavior: auto; } *,*::before,*::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* Project links are an explicit pair: browse the work or inspect public source. */
+.project-actions { margin-top: auto; display: flex; align-items: center; flex-wrap: wrap; gap: 0 24px; }
+.project-actions .project-action { margin-top: 0; }
+.project-repository span { font-size: 16px; margin-left: 2px; }
+.community-role { margin-top: 10px; margin-bottom: 0; }

@@ -25,17 +25,24 @@ export function ProjectsSection({ text }: Readonly<{ text: Messages }>) {
                 <h3>{project.name}</h3>
                 <p className="project-type">{projectText.type}</p>
                 <p className="project-status" aria-label={text.accessibility.projectStatus + ": " + statuses.map(status => text.projectsSection.statuses[status]).join(", ")}>
-                  {statuses.map(status => text.projectsSection.statuses[status]).join(" / ")}
+                  {statuses.map(status => text.projectsSection.statuses[status]).join(", ")}
                 </p>
                 <p>{projectText.context}</p>
                 <p>{projectText.build}</p>
                 <p className="project-stack" aria-label={text.accessibility.technologiesUsed + ": " + project.technologies.map(technology => technology === "Responsive Design" ? text.projectsSection.technologyLabels[technology] : technology).join(", ")}>
                   {project.technologies.map(technology => technology === "Responsive Design" ? text.projectsSection.technologyLabels[technology] : technology).join(", ")}
                 </p>
-                <a className="project-action" href={project.url ?? project.image} target="_blank" rel="noopener noreferrer">
-                  {projectText.action}
-                  <span className="sr-only">: {project.name}. {text.accessibility.externalLink}</span>
-                </a>
+                <div className="project-actions">
+                  <a className="project-action" href={project.url ?? project.image} target="_blank" rel="noopener noreferrer">
+                    {projectText.action}
+                    <span className="sr-only">: {project.name}. {text.accessibility.externalLink}</span>
+                  </a>
+                  {project.repositoryUrl && (
+                    <a className="project-action project-repository" href={project.repositoryUrl} target="_blank" rel="noopener noreferrer" aria-label={`GitHub: ${project.name}. ${text.accessibility.externalLink}`}>
+                      GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           );

@@ -70,8 +70,8 @@ const english = {
   about: {
     title: "About Me",
     paragraphs: [
-      "I’m a Full-Stack Developer from Brazil focused on building practical web systems for real businesses. My work spans backend and frontend development, databases, deployment and infrastructure, with security considered from the start.",
-      "I work on paid client projects and currently mentor six students, helping them understand how software is designed and built rather than simply copying code. I continue developing my engineering skills through production work and formal Computer Science study.",
+      "I develop the internal ERP at Techniks in Pelotas, Brazil, working on the software used to manage the repair business. I also build web systems for clients in Brazil and Portugal.",
+      "I study Computer Science at the University of the People and mentor six programming students, with an emphasis on understanding the code they write.",
     ],
   },
   education: {
@@ -109,7 +109,7 @@ const english = {
     personalTitle: "Selected Engineering Project",
     personalType: "Personal Project",
     personalLabels: { goal: "Engineering goal", implementation: "Implementation", reliability: "Reliability" },
-    statuses: { live: "Live", production: "In Production", paid: "Paid Client Project", internal: "Private internal system", development: "In Development", preview: "Public Preview" },
+    statuses: { live: "Live", production: "In production", paid: "Paid client project", internal: "Private internal system", development: "In development", preview: "Public preview" },
     technologyLabels: { "Responsive Design": "Responsive Design" },
     techniks: {
       type: "ERP for a repair business",
@@ -121,16 +121,16 @@ const english = {
     screenshotNote: "Screenshot with demonstration data. The live system is private.",
     fourFight: {
       type: "Full-Stack Gym Management System",
-      action: "View Live Project",
+      action: "Visit website",
       context: "A production platform for a martial arts academy, combining its public website with day-to-day management tools.",
       build: "Public website, authentication, protected areas, administration and student management, membership flows, video uploads, PostgreSQL data management, VPS infrastructure, HTTPS/TLS and production deployment.",
       imageAlt: "4Four Fight Academy website home page",
     },
     norad: {
       type: "Finance Company Website",
-      action: "View Public Preview",
+      action: "View Public preview",
       context: "An institutional website in development for a finance company focused on real estate credit and Home Equity.",
-      build: "A responsive React and TypeScript frontend with a clear content structure and a professional visual system focused on trust and clarity.",
+      build: "I developed the responsive frontend using React, TypeScript and Tailwind CSS.",
       imageAlt: "Norad Capital website home page",
     },
     localAiAssistant: {
@@ -190,9 +190,9 @@ const english = {
     title: "NextStack Academy",
     role: "Founder",
     type: "Developer Community",
-    description: "I created NextStack Academy as a place where developers can learn from each other, share technical knowledge, exchange ideas and build projects together. It is centered on practical collaboration and communication between programmers.",
+    description: "I founded NextStack Academy to give developers a place to ask technical questions, exchange feedback and work on projects together.",
     visionLabel: "Long-term vision",
-    vision: "Grow toward an international community that connects developers from different backgrounds.",
+    vision: "My goal is to connect developers across countries and experience levels.",
     principles: {
       learn: { title: "Learn Together", description: "Learn through shared knowledge and technical experience." },
       build: { title: "Build Together", description: "Turn ideas into projects through real collaboration." },
@@ -264,8 +264,8 @@ const portuguese = {
   about: {
     title: "Sobre mim",
     paragraphs: [
-      "Sou Desenvolvedor Full-Stack do Brasil, focado em criar sistemas web práticos para empresas reais. Meu trabalho envolve backend, frontend, bancos de dados, deploy e infraestrutura, considerando segurança desde o início.",
-      "Trabalho em projetos pagos para clientes e atualmente acompanho seis alunos como mentor, ajudando-os a entender como um software é projetado e construído, em vez de apenas copiar código. Continuo desenvolvendo minhas habilidades por meio de trabalho em produção e da formação em Ciência da Computação.",
+      "Desenvolvo o ERP interno da Techniks em Pelotas, trabalhando no software que organiza a operação da assistência técnica. Também desenvolvo sistemas web para clientes no Brasil e em Portugal.",
+      "Curso Ciência da Computação na University of the People e acompanho seis alunos de programação como mentor, com foco na compreensão do código que escrevem.",
     ],
   },
   education: {
@@ -315,7 +315,7 @@ const portuguese = {
     screenshotNote: "Captura com dados de demonstração. O sistema em produção é privado.",
     fourFight: {
       type: "Sistema Full-Stack de gestão para academia",
-      action: "Ver projeto ao vivo",
+      action: "Visitar site",
       context: "Uma plataforma em produção para uma academia de artes marciais, unindo o site público a ferramentas de gestão do dia a dia.",
       build: "Site público, autenticação, áreas protegidas, administração e gestão de alunos, fluxos de mensalidades, upload de vídeos, gestão de dados com PostgreSQL, infraestrutura em VPS, HTTPS/TLS e deploy em produção.",
       imageAlt: "Página inicial do site da 4Four Fight Academy",
@@ -324,7 +324,7 @@ const portuguese = {
       type: "Site para empresa do setor financeiro",
       action: "Ver prévia pública",
       context: "Um site institucional em desenvolvimento para uma empresa focada em crédito imobiliário e Home Equity.",
-      build: "Um frontend responsivo em React e TypeScript, com estrutura de conteúdo clara e um sistema visual profissional focado em confiança e clareza.",
+      build: "Desenvolvi o frontend responsivo com React, TypeScript e Tailwind CSS.",
       imageAlt: "Página inicial do site da Norad Capital",
     },
     localAiAssistant: {
@@ -384,9 +384,9 @@ const portuguese = {
     title: "NextStack Academy",
     role: "Fundador",
     type: "Comunidade de Desenvolvedores",
-    description: "Criei a NextStack Academy como um espaço onde desenvolvedores podem aprender uns com os outros, compartilhar conhecimento técnico, trocar ideias e construir projetos juntos. A comunidade é centrada na colaboração prática e na comunicação entre programadores.",
+    description: "Criei a NextStack Academy para que desenvolvedores possam tirar dúvidas técnicas, compartilhar feedback e trabalhar em projetos juntos.",
     visionLabel: "Visão de longo prazo",
-    vision: "Crescer em direção a uma comunidade internacional que conecte desenvolvedores de diferentes contextos.",
+    vision: "Meu objetivo é conectar desenvolvedores de diferentes países e níveis de experiência.",
     principles: {
       learn: { title: "Aprender juntos", description: "Aprender por meio de conhecimento e experiências técnicas compartilhadas." },
       build: { title: "Construir juntos", description: "Transformar ideias em projetos por meio de colaboração real." },
@@ -397,7 +397,7 @@ const portuguese = {
   contact: {
     titleStart: "Vamos construir algo",
     titleEmphasis: "real.",
-    description: "Tem um projeto, oportunidade ou pergunta? Conte o que você está tentando construir.",
+    description: "Para projetos, vagas de desenvolvimento ou estágios, entre em contato.",
     email: "E-mail",
     whatsapp: "WhatsApp",
     github: "GitHub",
@@ -456,8 +456,8 @@ const spanish = {
   about: {
     title: "Sobre mí",
     paragraphs: [
-      "Soy desarrollador Full-Stack de Brasil, enfocado en crear sistemas web prácticos para empresas reales. Mi trabajo abarca backend, frontend, bases de datos, despliegue e infraestructura, considerando la seguridad desde el principio.",
-      "Trabajo en proyectos remunerados para clientes y actualmente acompaño como mentor a seis estudiantes, ayudándolos a entender cómo se diseña y construye el software en lugar de limitarse a copiar código. Continúo desarrollando mis habilidades mediante trabajo en producción y estudios formales de Ciencias de la Computación.",
+      "Desarrollo el ERP interno de Techniks en Pelotas, Brasil, trabajando en el software que organiza las operaciones del servicio técnico. También desarrollo sistemas web para clientes en Brasil y Portugal.",
+      "Estudio Ciencias de la Computación en University of the People y soy mentor de seis estudiantes de programación, con énfasis en que comprendan el código que escriben.",
     ],
   },
   education: {
@@ -516,7 +516,7 @@ const spanish = {
       type: "Sitio web para el sector financiero",
       action: "Ver vista previa pública",
       context: "Un sitio institucional en desarrollo para una empresa enfocada en crédito inmobiliario y Home Equity.",
-      build: "Un frontend responsivo con React y TypeScript, una estructura de contenido clara y un sistema visual profesional enfocado en la confianza y la claridad.",
+      build: "Desarrollé el frontend adaptable con React, TypeScript y Tailwind CSS.",
       imageAlt: "Página de inicio del sitio web de Norad Capital",
     },
     localAiAssistant: {
@@ -576,9 +576,9 @@ const spanish = {
     title: "NextStack Academy",
     role: "Fundador",
     type: "Comunidad de Desarrolladores",
-    description: "Creé NextStack Academy como un espacio donde los desarrolladores pueden aprender unos de otros, compartir conocimientos técnicos, intercambiar ideas y construir proyectos juntos. La comunidad se centra en la colaboración práctica y la comunicación entre programadores.",
+    description: "Fundé NextStack Academy para que los desarrolladores puedan resolver dudas técnicas, intercambiar comentarios y trabajar juntos en proyectos.",
     visionLabel: "Visión a largo plazo",
-    vision: "Crecer hacia una comunidad internacional que conecte a desarrolladores de distintos contextos.",
+    vision: "Mi objetivo es conectar desarrolladores de distintos países y niveles de experiencia.",
     principles: {
       learn: { title: "Aprender juntos", description: "Aprender mediante conocimientos y experiencias técnicas compartidas." },
       build: { title: "Construir juntos", description: "Convertir ideas en proyectos a través de una colaboración real." },
@@ -589,7 +589,7 @@ const spanish = {
   contact: {
     titleStart: "Construyamos algo",
     titleEmphasis: "real.",
-    description: "¿Tienes un proyecto, una oportunidad o una pregunta? Cuéntame qué estás intentando construir.",
+    description: "Para proyectos, puestos de desarrollo o prácticas, ponte en contacto conmigo.",
     email: "Correo",
     whatsapp: "WhatsApp",
     github: "GitHub",
