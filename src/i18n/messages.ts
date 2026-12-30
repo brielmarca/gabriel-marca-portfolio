@@ -65,7 +65,7 @@ const english = {
     role: "Full-Stack Developer",
     summary: "I develop and maintain business software, from Java and Spring Boot APIs to React interfaces and PostgreSQL databases.",
     contact: "Contact",
-    projects: "View projects",
+    projects: "View featured work",
   },
   about: {
     title: "About Me",
@@ -128,7 +128,7 @@ const english = {
     },
     norad: {
       type: "Finance Company Website",
-      action: "View Public preview",
+      action: "View preview",
       context: "An institutional website in development for a finance company focused on real estate credit and Home Equity.",
       build: "I developed the responsive frontend using React, TypeScript and Tailwind CSS.",
       imageAlt: "Norad Capital website home page",
@@ -259,7 +259,7 @@ const portuguese = {
     role: "Desenvolvedor Full-Stack",
     summary: "Desenvolvo e mantenho sistemas para empresas, de APIs em Java e Spring Boot a interfaces React e bancos PostgreSQL.",
     contact: "Contato",
-    projects: "Ver projetos",
+    projects: "Ver projetos em destaque",
   },
   about: {
     title: "Sobre mim",
@@ -451,7 +451,7 @@ const spanish = {
     role: "Desarrollador Full-Stack",
     summary: "Desarrollo y mantengo sistemas para empresas, desde APIs en Java y Spring Boot hasta interfaces React y bases PostgreSQL.",
     contact: "Contáctame",
-    projects: "Ver proyectos",
+    projects: "Ver proyectos destacados",
   },
   about: {
     title: "Sobre mí",

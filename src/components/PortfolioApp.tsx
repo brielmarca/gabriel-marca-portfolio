@@ -160,7 +160,7 @@ export function PortfolioApp() {
   useEffect(() => {
     if (!isOpen) return;
 
-    const desktopQuery = window.matchMedia("(min-width: 1050px)");
+    const desktopQuery = window.matchMedia("(min-width: 1200px)");
     const previousOverflow = document.body.style.overflow;
     const main = document.querySelector("main");
     const footer = document.querySelector("footer");
@@ -236,10 +236,10 @@ export function PortfolioApp() {
       <a className="skip-link" href="#main-content">{text.accessibility.skip}</a>
       <header className="site-header">
         <div className="page-container header-inner enhanced-header-inner">
-          <a className="brand" href="#home" aria-label={text.accessibility.brand}>Gabriel Marca</a>
+          <a className="brand" href="#home" aria-label={text.accessibility.brand}>GM<span>.</span></a>
           <nav aria-label={text.accessibility.primaryNavigation} className="desktop-nav">
             <ul className="desktop-nav-list">
-              {navigationLinks.filter((link) => link.id !== "home").map((link) => (
+              {navigationLinks.map((link) => (
                 <li key={link.id}>
                   <a className="nav-link" href={link.href} aria-current={activeSection === link.id ? "location" : undefined}>{text.navigation[link.id]}</a>
                 </li>
@@ -284,6 +284,7 @@ export function PortfolioApp() {
       <main id="main-content" tabIndex={-1}>
         <HeroSection text={text} />
         <ProjectsSection text={text} />
+        <CommunitySection text={text} />
         <section id="about" className="content-section page-container" aria-labelledby="about-title">
           <div className="about-layout">
             <div className="section-heading">
@@ -292,7 +293,6 @@ export function PortfolioApp() {
             <div className="about-copy">{text.about.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
           </div>
         </section>
-        <CommunitySection text={text} />
         <section id="skills" className="content-section page-container" aria-labelledby="skills-title">
           <div className="section-heading">
             <h2 id="skills-title" tabIndex={-1}>{text.skillsSection.title}</h2>
