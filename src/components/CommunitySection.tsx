@@ -12,7 +12,6 @@ export function CommunitySection({ text }: Readonly<{ text: Messages }>) {
         <div className="community-introduction">
           <p className="community-role">
             <span>{text.community.role}</span>
-            <span aria-hidden="true">·</span>
             <span>{text.community.type}</span>
           </p>
           <p className="community-description">{text.community.description}</p>
@@ -21,7 +20,7 @@ export function CommunitySection({ text }: Readonly<{ text: Messages }>) {
             <p>{text.community.vision}</p>
           </div>
         </div>
-        <ol className="community-principles">
+        <ul className="community-principles">
           {principleKeys.map((key) => (
             <li key={key}>
               <div>
@@ -30,7 +29,7 @@ export function CommunitySection({ text }: Readonly<{ text: Messages }>) {
               </div>
             </li>
           ))}
-        </ol>
+        </ul>
       </article>
     </section>
   );

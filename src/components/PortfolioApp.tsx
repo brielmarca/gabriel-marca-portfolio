@@ -160,7 +160,7 @@ export function PortfolioApp() {
   useEffect(() => {
     if (!isOpen) return;
 
-    const desktopQuery = window.matchMedia("(min-width: 1200px)");
+    const desktopQuery = window.matchMedia("(min-width: 1050px)");
     const previousOverflow = document.body.style.overflow;
     const main = document.querySelector("main");
     const footer = document.querySelector("footer");
@@ -234,14 +234,12 @@ export function PortfolioApp() {
   return (
     <>
       <a className="skip-link" href="#main-content">{text.accessibility.skip}</a>
-      <div className="ambient ambient-purple" aria-hidden="true" />
-      <div className="ambient ambient-blue" aria-hidden="true" />
       <header className="site-header">
         <div className="page-container header-inner enhanced-header-inner">
-          <a className="brand" href="#home" aria-label={text.accessibility.brand}>GM<span>.</span></a>
-          <nav aria-label={text.accessibility.primaryNavigation} className="hidden md:block">
-            <ul className="flex items-center gap-1 lg:gap-4">
-              {navigationLinks.map((link) => (
+          <a className="brand" href="#home" aria-label={text.accessibility.brand}>Gabriel Marca</a>
+          <nav aria-label={text.accessibility.primaryNavigation} className="desktop-nav">
+            <ul className="desktop-nav-list">
+              {navigationLinks.filter((link) => link.id !== "home").map((link) => (
                 <li key={link.id}>
                   <a className="nav-link" href={link.href} aria-current={activeSection === link.id ? "location" : undefined}>{text.navigation[link.id]}</a>
                 </li>
@@ -253,7 +251,7 @@ export function PortfolioApp() {
               <LanguageSelector text={text.language} />
               <ThemeControl label={themeLabel} theme={theme} onClick={toggleTheme} />
             </div>
-            <div className="md:hidden mobile-menu-wrapper" ref={menuWrapperRef}>
+            <div className="mobile-menu-wrapper" ref={menuWrapperRef}>
               <button
                 ref={menuButtonRef}
                 type="button"
@@ -286,7 +284,6 @@ export function PortfolioApp() {
       <main id="main-content" tabIndex={-1}>
         <HeroSection text={text} />
         <ProjectsSection text={text} />
-        <CommunitySection text={text} />
         <section id="about" className="content-section page-container" aria-labelledby="about-title">
           <div className="about-layout">
             <div className="section-heading">
@@ -295,10 +292,10 @@ export function PortfolioApp() {
             <div className="about-copy">{text.about.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
           </div>
         </section>
+        <CommunitySection text={text} />
         <section id="skills" className="content-section page-container" aria-labelledby="skills-title">
           <div className="section-heading">
             <h2 id="skills-title" tabIndex={-1}>{text.skillsSection.title}</h2>
-            <p className="section-description">{text.skillsSection.description}</p>
           </div>
 
           {/* Core Stack - primary engineering profile */}
@@ -306,9 +303,8 @@ export function PortfolioApp() {
             {coreSkillCategories.map((category) => (
               <article className="skill-card enhanced-skill-card" data-category={category.icon} key={category.code}>
                 <div className="skill-card-header">
-                  <span className="skill-icon" aria-hidden="true"><SkillGlyph icon={category.icon} /></span>
                   <h3>{text.skillLabels[category.icon]}</h3>
-                  </div>
+                </div>
                 <ul>
                   {category.items.map((item, index) => {
                     const startsGroup = item.group && item.group !== category.items[index - 1]?.group;
@@ -355,7 +351,7 @@ export function PortfolioApp() {
         <EducationSection text={text} />
         <section id="contact" className="contact-section page-container" aria-labelledby="contact-title">
           <div className="contact-panel">
-            <h2 id="contact-title" tabIndex={-1}>{text.contact.titleStart} <em>{text.contact.titleEmphasis}</em></h2>
+            <h2 id="contact-title" tabIndex={-1}>{text.navigation.contact}</h2>
             <p>{text.contact.description}</p>
             <div className="contact-links">
               <ContactAction label={text.contact.email} detail={text.contact.emailAction} accessibleLabel={format(text.accessibility.contactAction, "method", text.contact.email)} href={`mailto:${emailAddress}`} icon={SiGmail} color="#EA4335" platform="email" primary />

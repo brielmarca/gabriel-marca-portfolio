@@ -60,12 +60,12 @@ const english = {
     contact: "CHANNEL :: CONTACT",
   },
   hero: {
-    availability: "Open to opportunities in software engineering",
+    availability: "Available for software development roles and internships.",
     name: "Gabriel Marca",
     role: "Full-Stack Developer",
-    summary: "I build secure web systems across backend, frontend, databases and production infrastructure, with real client work running in production.",
-    contact: "Contact Me",
-    projects: "View Featured Work",
+    summary: "I develop and maintain business software, from Java and Spring Boot APIs to React interfaces and PostgreSQL databases.",
+    contact: "Contact",
+    projects: "View projects",
   },
   about: {
     title: "About Me",
@@ -97,13 +97,13 @@ const english = {
       },
     },
   },
-  skillsSection: { title: "Core Engineering Stack", description: "The technologies I use to build and deliver full-stack systems.", groups: { technologies: "Technologies", engineeringConcepts: "Engineering concepts" }, additionalTitle: "Additional technologies" },
+  skillsSection: { title: "Technical skills", description: "The technologies I use to build and deliver full-stack systems.", groups: { technologies: "Technologies", engineeringConcepts: "Engineering concepts" }, additionalTitle: "Additional technologies" },
   skillLabels: {
     backend: "Backend", frontend: "Frontend", databases: "Databases", infrastructure: "Infrastructure", security: "Security", languages: "Languages", tools: "Tools",
     springBoot: "Spring Boot", nodeJs: "Node.js", express: "Express", restApi: "REST APIs", businessLogic: "Business Logic", react: "React", html5: "HTML5", css3: "CSS3", tailwindCss: "Tailwind CSS", vite: "Vite", responsiveDesign: "Responsive Design", postgresql: "PostgreSQL", mysql: "MySQL", mariadb: "MariaDB", mongodb: "MongoDB", redis: "Redis", supabase: "Supabase", sqlite: "SQLite", prisma: "Prisma", dataModeling: "Data Modeling", databaseIndexing: "Database Indexing", queryOptimization: "Query Optimization", transactions: "Transactions", databaseMigrations: "Database Migrations", backupStrategy: "Backup Strategy", docker: "Docker", dockerCompose: "Docker Compose", linux: "Linux", vps: "VPS", nginx: "Nginx", cloudflare: "Cloudflare", cloudflarePages: "Cloudflare Pages", productionDeployment: "Production Deployment", logging: "Logging", errorTracking: "Error Tracking", caching: "Caching", cdn: "CDN", authenticationAuthorization: "Authentication & Authorization", jwt: "JWT Authentication", springSecurity: "Spring Security", roleBasedAccess: "Role-Based Access Control", mfa: "MFA / TOTP", rateLimiting: "Rate Limiting", cors: "CORS", https: "HTTPS / TLS", secureCredentials: "Secure Credential Handling", environmentVariables: "Environment Variables", java: "Java", javascript: "JavaScript", typescript: "TypeScript", python: "Python", php: "PHP", c: "C", cplusplus: "C++", csharp: "C#", git: "Git", github: "GitHub", intellijIdea: "IntelliJ IDEA", visualStudioCode: "Visual Studio Code", postman: "Postman", opencode: "OpenCode",
   } satisfies Record<SkillIconId, string>,
   projectsSection: {
-    title: "Featured Work",
+    title: "Selected projects",
     contextLabel: "Context",
     buildLabel: "What I built",
     personalTitle: "Selected Engineering Project",
@@ -112,7 +112,7 @@ const english = {
     statuses: { live: "Live", production: "In Production", paid: "Paid Client Project", internal: "Private internal system", development: "In Development", preview: "Public Preview" },
     technologyLabels: { "Responsive Design": "Responsive Design" },
     techniks: {
-      type: "Business management & repair operations ERP",
+      type: "ERP for a repair business",
       action: "View dashboard screenshot",
       context: "An internal ERP in production for Techniks, a computer and electronics repair business.",
       build: "I develop and maintain workflows for repair orders, customer management, inventory, point of sale and access control, including backend APIs, database migrations and production deployment.",
@@ -203,7 +203,7 @@ const english = {
   contact: {
     titleStart: "Let’s build something",
     titleEmphasis: "real.",
-    description: "Have a project, opportunity or question? Tell me what you are trying to build.",
+    description: "For project inquiries, software development roles or internships, get in touch.",
     email: "Email",
     whatsapp: "WhatsApp",
     github: "GitHub",
@@ -254,12 +254,12 @@ const portuguese = {
   navigation: { home: "Início", projects: "Projetos", experience: "Experiência", community: "Comunidade", about: "Sobre", skills: "Habilidades", education: "Formação", contact: "Contato" },
   annotations: { about: "MÓDULO :: SOBRE", community: "INICIATIVA :: COMUNIDADE", education: "// formação e direção", experience: "HISTÓRICO :: EXPERIÊNCIA PROFISSIONAL", skills: "MÓDULO :: HABILIDADES", projects: "MÓDULO :: PROJETOS", contact: "CANAL :: CONTATO" },
   hero: {
-    availability: "Disponível para oportunidades em engenharia de software",
+    availability: "Disponível para vagas e estágios em desenvolvimento de software.",
     name: "Gabriel Marca",
     role: "Desenvolvedor Full-Stack",
-    summary: "Desenvolvo sistemas web seguros, atuando em backend, frontend, bancos de dados e infraestrutura de produção, com trabalho real para clientes em produção.",
-    contact: "Entre em contato",
-    projects: "Ver projetos em destaque",
+    summary: "Desenvolvo e mantenho sistemas para empresas, de APIs em Java e Spring Boot a interfaces React e bancos PostgreSQL.",
+    contact: "Contato",
+    projects: "Ver projetos",
   },
   about: {
     title: "Sobre mim",
@@ -291,13 +291,13 @@ const portuguese = {
       },
     },
   },
-  skillsSection: { title: "Stack principal de engenharia", description: "As tecnologias que uso para desenvolver e entregar sistemas full-stack.", groups: { technologies: "Tecnologias", engineeringConcepts: "Conceitos de engenharia" }, additionalTitle: "Tecnologias adicionais" },
+  skillsSection: { title: "Habilidades técnicas", description: "As tecnologias que uso para desenvolver e entregar sistemas full-stack.", groups: { technologies: "Tecnologias", engineeringConcepts: "Conceitos de engenharia" }, additionalTitle: "Tecnologias adicionais" },
   skillLabels: {
     backend: "Backend", frontend: "Frontend", databases: "Bancos de dados", infrastructure: "Infraestrutura", security: "Segurança", languages: "Linguagens", tools: "Ferramentas",
     springBoot: "Spring Boot", nodeJs: "Node.js", express: "Express", restApi: "REST APIs", businessLogic: "Lógica de negócio", react: "React", html5: "HTML5", css3: "CSS3", tailwindCss: "Tailwind CSS", vite: "Vite", responsiveDesign: "Design responsivo", postgresql: "PostgreSQL", mysql: "MySQL", mariadb: "MariaDB", mongodb: "MongoDB", redis: "Redis", supabase: "Supabase", sqlite: "SQLite", prisma: "Prisma", dataModeling: "Modelagem de dados", databaseIndexing: "Indexação de banco de dados", queryOptimization: "Otimização de consultas", transactions: "Transações", databaseMigrations: "Migrações de banco de dados", backupStrategy: "Estratégia de backup", docker: "Docker", dockerCompose: "Docker Compose", linux: "Linux", vps: "VPS", nginx: "Nginx", cloudflare: "Cloudflare", cloudflarePages: "Cloudflare Pages", productionDeployment: "Deploy em produção", logging: "Logs", errorTracking: "Rastreamento de erros", caching: "Cache", cdn: "CDN", authenticationAuthorization: "Autenticação e autorização", jwt: "Autenticação JWT", springSecurity: "Spring Security", roleBasedAccess: "Controle de acesso baseado em funções", mfa: "MFA / TOTP", rateLimiting: "Rate Limiting", cors: "CORS", https: "HTTPS / TLS", secureCredentials: "Tratamento seguro de credenciais", environmentVariables: "Variáveis de ambiente", java: "Java", javascript: "JavaScript", typescript: "TypeScript", python: "Python", php: "PHP", c: "C", cplusplus: "C++", csharp: "C#", git: "Git", github: "GitHub", intellijIdea: "IntelliJ IDEA", visualStudioCode: "Visual Studio Code", postman: "Postman", opencode: "OpenCode",
   },
   projectsSection: {
-    title: "Projetos em destaque",
+    title: "Projetos",
     contextLabel: "Contexto",
     buildLabel: "O que desenvolvi",
     personalTitle: "Projeto de Engenharia Selecionado",
@@ -306,7 +306,7 @@ const portuguese = {
     statuses: { live: "Ao vivo", production: "Em produção", paid: "Projeto pago para cliente", development: "Em desenvolvimento", preview: "Prévia pública", internal: "Sistema interno privado" },
     technologyLabels: { "Responsive Design": "Design responsivo" },
     techniks: {
-      type: "ERP de gestão e assistência técnica",
+      type: "ERP para assistência técnica",
       action: "Ver captura do painel",
       context: "ERP interno em produção na Techniks, empresa de assistência técnica de computadores e eletrônicos.",
       build: "Desenvolvo e mantenho fluxos de ordens de serviço, clientes, estoque, ponto de venda e controle de acesso, incluindo APIs, migrações de banco de dados e implantação em produção.",
@@ -446,12 +446,12 @@ const spanish = {
   navigation: { home: "Inicio", projects: "Proyectos", experience: "Experiencia", community: "Comunidad", about: "Sobre mí", skills: "Habilidades", education: "Formación", contact: "Contacto" },
   annotations: { about: "MÓDULO :: SOBRE MÍ", community: "INICIATIVA :: COMUNIDAD", education: "// formación y dirección", experience: "HISTORIAL :: EXPERIENCIA PROFESIONAL", skills: "MÓDULO :: HABILIDADES", projects: "MÓDULO :: PROYECTOS", contact: "CANAL :: CONTACTO" },
   hero: {
-    availability: "Disponible para oportunidades de ingeniería de software",
+    availability: "Disponible para puestos y prácticas en desarrollo de software.",
     name: "Gabriel Marca",
     role: "Desarrollador Full-Stack",
-    summary: "Desarrollo sistemas web seguros en backend, frontend, bases de datos e infraestructura de producción, con trabajo real para clientes en producción.",
+    summary: "Desarrollo y mantengo sistemas para empresas, desde APIs en Java y Spring Boot hasta interfaces React y bases PostgreSQL.",
     contact: "Contáctame",
-    projects: "Ver proyectos destacados",
+    projects: "Ver proyectos",
   },
   about: {
     title: "Sobre mí",
@@ -483,13 +483,13 @@ const spanish = {
       },
     },
   },
-  skillsSection: { title: "Stack principal de ingeniería", description: "Las tecnologías que utilizo para desarrollar y entregar sistemas full-stack.", groups: { technologies: "Tecnologías", engineeringConcepts: "Conceptos de ingeniería" }, additionalTitle: "Tecnologías adicionales" },
+  skillsSection: { title: "Habilidades técnicas", description: "Las tecnologías que utilizo para desarrollar y entregar sistemas full-stack.", groups: { technologies: "Tecnologías", engineeringConcepts: "Conceptos de ingeniería" }, additionalTitle: "Tecnologías adicionales" },
   skillLabels: {
     backend: "Backend", frontend: "Frontend", databases: "Bases de datos", infrastructure: "Infraestructura", security: "Seguridad", languages: "Lenguajes", tools: "Herramientas",
     springBoot: "Spring Boot", nodeJs: "Node.js", express: "Express", restApi: "REST APIs", businessLogic: "Lógica de negocio", react: "React", html5: "HTML5", css3: "CSS3", tailwindCss: "Tailwind CSS", vite: "Vite", responsiveDesign: "Diseño responsivo", postgresql: "PostgreSQL", mysql: "MySQL", mariadb: "MariaDB", mongodb: "MongoDB", redis: "Redis", supabase: "Supabase", sqlite: "SQLite", prisma: "Prisma", dataModeling: "Modelado de datos", databaseIndexing: "Indexación de bases de datos", queryOptimization: "Optimización de consultas", transactions: "Transacciones", databaseMigrations: "Migraciones de bases de datos", backupStrategy: "Estrategia de copias de seguridad", docker: "Docker", dockerCompose: "Docker Compose", linux: "Linux", vps: "VPS", nginx: "Nginx", cloudflare: "Cloudflare", cloudflarePages: "Cloudflare Pages", productionDeployment: "Deploy en producción", logging: "Registros", errorTracking: "Seguimiento de errores", caching: "Caché", cdn: "CDN", authenticationAuthorization: "Autenticación y autorización", jwt: "Autenticación JWT", springSecurity: "Spring Security", roleBasedAccess: "Control de acceso basado en roles", mfa: "MFA / TOTP", rateLimiting: "Rate Limiting", cors: "CORS", https: "HTTPS / TLS", secureCredentials: "Gestión segura de credenciales", environmentVariables: "Variables de entorno", java: "Java", javascript: "JavaScript", typescript: "TypeScript", python: "Python", php: "PHP", c: "C", cplusplus: "C++", csharp: "C#", git: "Git", github: "GitHub", intellijIdea: "IntelliJ IDEA", visualStudioCode: "Visual Studio Code", postman: "Postman", opencode: "OpenCode",
   },
   projectsSection: {
-    title: "Proyectos destacados",
+    title: "Proyectos",
     contextLabel: "Contexto",
     buildLabel: "Lo que desarrollé",
     personalTitle: "Proyecto de Ingeniería Seleccionado",
@@ -498,7 +498,7 @@ const spanish = {
     statuses: { live: "En vivo", production: "En producción", paid: "Proyecto remunerado para cliente", development: "En desarrollo", preview: "Vista previa pública", internal: "Sistema interno privado" },
     technologyLabels: { "Responsive Design": "Diseño responsivo" },
     techniks: {
-      type: "ERP de gestión y servicio técnico",
+      type: "ERP para servicio técnico",
       action: "Ver captura del panel",
       context: "ERP interno en producción para Techniks, empresa de reparación de computadoras y electrónica.",
       build: "Desarrollo y mantengo flujos de órdenes de servicio, clientes, inventario, punto de venta y control de acceso, incluyendo APIs, migraciones de base de datos y despliegue en producción.",
